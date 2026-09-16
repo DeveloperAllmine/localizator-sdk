@@ -3,7 +3,7 @@
 **Over-The-Air (OTA) çeviri SDK'sı** — React Native ve Next.js için offline-first istemci.
 Uygulama mağaza güncellemesi beklemeden yeni çevirileri alır.
 
-Bu depo [`kilinc89/localizator`](https://github.com/kilinc89/localizator) monorepo'sundan
+Bu depo [`DeveloperAllmine/localizator`](https://github.com/DeveloperAllmine/localizator) monorepo'sundan
 üretilir. Derlenmiş `dist/` klasörü depoya commit edilir; `github:` ile kurulduğunda
 ek bir derleme adımı çalışmaz.
 
@@ -14,16 +14,16 @@ npm'e yayınlanmaz; doğrudan GitHub'dan kurulur:
 ```json
 {
   "dependencies": {
-    "localizator-sdk": "github:kilinc89/localizator-sdk"
+    "localizator-sdk": "github:DeveloperAllmine/localizator-sdk"
   }
 }
 ```
 
 ```bash
-npm install github:kilinc89/localizator-sdk
+npm install github:DeveloperAllmine/localizator-sdk
 
 # belirli bir sürüme sabitlemek için (önerilir):
-npm install github:kilinc89/localizator-sdk#v1.0.0
+npm install github:DeveloperAllmine/localizator-sdk#v1.0.0
 ```
 
 React Native için ayrıca:
